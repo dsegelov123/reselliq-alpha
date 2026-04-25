@@ -1,0 +1,18 @@
+name: flipedge_backend
+description: Seeding scripts and backend services for FlipEdge Alpha.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  dotenv: ^4.2.0
+  supabase: ^2.0.0
+  # For image processing/vectorization if needed later
+  image: ^4.1.3
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0

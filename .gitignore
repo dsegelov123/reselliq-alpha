@@ -1,0 +1,9 @@
+ios/
+android/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.env
+node_modules/
